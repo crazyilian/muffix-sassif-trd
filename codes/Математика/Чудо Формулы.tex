@@ -143,6 +143,17 @@ $P(k)=\sum_{i=1}^{k}s_2(k,i)Q(i)
 $s_2^d(n,k)$ — число разбиений с расстоянием $\ge d$ внутри блока,
 $s_2^d(n,k)=s_2(n-d+1,k-d+1)$
 
+\item % Степени -> падающие факториалы
+$A(x)=\sum_{i=0}^{n}a_ix^i=\sum_{i=0}^{n}b_i\prod_{j=0}^{i-1}(x-j)$
+\\
+$b_k=[x^k]\left(\sum_{i=0}^{n}\frac{A(i)}{i!}x^i\right)
+\left(\sum_{j=0}^{n}\frac{(-1)^j}{j!}x^j\right)$
+
+\item % Падающие факториалы -> степени
+$a_k=\sum_{i=k}^{n}b_i s_1(i,k),\;
+A(k)=k![x^k]\left(\sum_{i=0}^{n}b_ix^i\right)
+\left(\sum_{j=0}^{n}\frac{x^j}{j!}\right)$
+
 \item % Сумма $i a^i$:
 $\sum_{i=1}^n i a^i=\frac{a\bigl(n a^{n+1}-(n+1)a^n+1\bigr)}{(a-1)^2}$
 
