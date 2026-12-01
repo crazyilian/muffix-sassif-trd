@@ -18,6 +18,37 @@ $\sum_{k=0}^{r}\binom{m}{k}\binom{n}{r-k}=\binom{m+n}{r}$
 \item % «Хоккейная клюшка» (сумма биномиалов по строке):
 $\sum_{i=r}^{n}\binom{i}{r}=\binom{n+1}{r+1}$
 
+\item % Биномиальные суммы с весами t, t^2 и t^3:
+$\sum_{t=0}^{n}t\binom{n}{t}=n2^{n-1}\quad(n\ge1)$
+\\
+$\sum_{t=0}^{n}t^2\binom{n}{t}=n(n+1)2^{n-2}\quad(n\ge2)$
+\\
+$\sum_{t=0}^{n}t^3\binom{n}{t}=n^2(n+3)2^{n-3}\quad(n\ge3)$
+
+\item % Взвешенные суммы по чётным и нечётным индексам:
+$\sum_{t\ge0}a^t\binom{n}{2t+r}
+=\left[\left(\begin{smallmatrix}1&a\\1&1\end{smallmatrix}\right)^n\right]_{r+1,1},
+\quad 0\le r\le1$
+
+\item % Взвешенные суммы по остаткам по модулю 3:
+$\sum_{t\ge0}a^t\binom{n}{3t+r}
+=\left[\left(\begin{smallmatrix}1&0&a\\1&1&0\\0&1&1\end{smallmatrix}\right)^n\right]_{r+1,1},
+\quad 0\le r\le2$
+
+\item % Биномиальная сумма с весом binom(t,k) a^t:
+$\sum_{t=k}^{n}\binom{t}{k}a^t\binom{n}{t}
+=\binom{n}{k}a^k(1+a)^{n-k}$
+
+\item % Биномиальная сумма с весами Фибоначчи:
+$\sum_{t=0}^{n}\mathrm{Fib}_t\binom{n}{t}=\mathrm{Fib}_{2n}$
+
+\item % Знакочередующаяся биномиальная сумма со степенным весом:
+$\sum_{t=0}^{n}(-1)^{n-t}t^k\binom{n}{t}=n!\,s_2(k,n)$
+
+\item % Биномиальная сумма с весом a^t/(t+1). По модулю p достаточно n+1 < p.
+$\sum_{t=0}^{n}\frac{a^t}{t+1}\binom{n}{t}
+=\frac{(1+a)^{n+1}-1}{a(n+1)}\quad(a\ne0)$
+
 \item % Сдвинутый биномиальный базис для полиномиальных DP:
 \newcommand{\nxt}[1]{\textcolor{red}{\overline{\textcolor{black}{#1}}}}
 \textbf{Сдвинутый биномиальный базис}: \\
