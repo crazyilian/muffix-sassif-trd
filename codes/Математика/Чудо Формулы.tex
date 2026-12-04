@@ -15,6 +15,42 @@ $\sum_{i=0}^{k}\binom{n+i}{i}=\binom{n+k+1}{k}$
 \item % (Вандермонд) Свёртка биномиалов:
 $\sum_{k=0}^{r}\binom{m}{k}\binom{n}{r-k}=\binom{m+n}{r}$
 
+\item % Вандермонд с одинаковым направлением нижних индексов:
+$\sum_{k\ge0}\binom{m}{k}\binom{n}{k+d}=\binom{m+n}{n-d}$
+
+\item % Вандермонд с переменными верхними индексами:
+$\sum_{k=0}^{n}\binom{k}{a}\binom{n-k}{b}=\binom{n+1}{a+b+1}$
+
+\item % Вандермонд с биномиальным весом:
+$\sum_{k=0}^{r}\binom{k}{s}\binom{m}{k}\binom{n}{r-k}
+=\binom{m}{s}\binom{m+n-s}{r-s}$
+
+\item % Знакопеременная сумма со сдвигом верхнего индекса:
+$\sum_{k=0}^{n}(-1)^{n-k}\binom{n}{k}\binom{m+k}{r}=\binom{m}{r-n}$
+
+\item % Знакопеременные суммы квадратов и кубов (Диксон при r=3):
+$\sum_{k=0}^{2n}(-1)^k\binom{2n}{k}^r
+=(-1)^n\binom{2n}{n}\binom{rn}{2n},\quad 2\le r\le3$
+
+\item % Свёртка трёх биномиалов (Нанджундиа):
+$\sum_{k=0}^{\min(a,b)}\binom{a}{k}\binom{b}{k}\binom{n+k}{a+b}
+=\binom{n}{a}\binom{n}{b}$
+
+\item % Свёртка центральных биномиалов:
+$\sum_{k=0}^{n}\binom{2k}{k}\binom{2n-2k}{n-k}=4^n$
+
+\item % Знакопеременная сумма с двойным сдвигом:
+$\sum_{k=0}^{\lfloor n/2\rfloor}(-1)^k\binom{n-k}{k}\binom{2n-2k}{n-k}=2^n$
+
+\item % Свёртка Хагена--Роте:
+$\sum_{k=0}^{n}\frac{a}{a+bk}\binom{a+bk}{k}\binom{c-bk}{n-k}
+=\binom{a+c}{n}\quad(a\ge1,\ b\ge0,\ c\ge bn)$
+
+\item % Числа Делануа. С весом (-1)^s вместо 1 левая сумма равна 1.
+$\sum_{s=0}^{m}\binom{m}{s}\binom{n-s}{m}
+=\sum_{k=0}^{\min(m,n-m)}2^k\binom{m}{k}\binom{n-m}{k}
+\quad(0\le m\le n)$
+
 \item % «Хоккейная клюшка» (сумма биномиалов по строке):
 $\sum_{i=r}^{n}\binom{i}{r}=\binom{n+1}{r+1}$
 
